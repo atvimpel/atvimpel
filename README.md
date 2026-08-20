@@ -2,9 +2,12 @@
 
 ## yawn
 **working on**: website, half-broken pacman wrapper and dotfiles
+
 **looking for**: a cheap github organisation so i can farm github stars and followers
 
 ### state of affairs when it comes to:
 **ai**: openclaw + 9router, 16 providers set up. it's still not working well but
-**linux**: arch + hyprland, the ultimate larp setup
+
+**linux**: arch + hyprland, the ultimate larp setup. also comes with truckloads of scripts
+
 **actual coding skills**: ok with python and bash, basics of lua, barely hanging onto qml
