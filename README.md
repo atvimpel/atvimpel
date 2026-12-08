@@ -1,4 +1,5 @@
 <img width="1546" height="423" alt="image" src="https://github.com/user-attachments/assets/253d4234-bbc5-4d91-9bbf-ee7b61a84a4e" />
+
 ## life is a gimmick and a jokng
 **working on**: website, pacman wrapper, dotfiles, dev tui
 
